@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336861891885",
+    "project_id": "chemicaldetection-c93fa",
+    "storage_bucket": "chemicaldetection-c93fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336861891885:android:fdb3b76f8e05fbc9ce97a4",
+        "android_client_info": {
+          "package_name": "com.example.chemi_d"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1ZxN50SEYmHIfXkT08QzZRNyeTskCKV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
